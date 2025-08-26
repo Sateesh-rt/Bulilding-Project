@@ -1,0 +1,115 @@
+🔹 1. Programming & Core Fundamentals
+
+Core Java / OOPs concepts (Encapsulation, Inheritance, Polymorphism, Abstraction)
+
+Java 8+ features (Streams, Lambdas, Optional, Functional Interfaces)
+
+Exception Handling & Logging
+
+Generics & Collections Framework
+
+Multithreading & Concurrency
+
+Design Patterns (Singleton, Factory, Observer, Builder, etc.)
+
+SOLID Principles (Clean code and maintainability)
+
+🔹 2. Backend Development
+
+Spring Framework (Core + Boot)
+
+Dependency Injection (IoC)
+
+Spring Boot starters (auto configuration)
+
+REST APIs (Controllers, Services, Repositories)
+
+Exception Handling (Global handler)
+
+Spring Profiles (dev, test, prod)
+
+Spring Data JPA / Hibernate
+
+Entity mapping (OneToOne, OneToMany, ManyToMany)
+
+Transactions
+
+JPQL & Criteria Queries
+
+Lazy vs Eager loading
+
+Spring Security (basic + JWT/OAuth2)
+
+Authentication & Authorization
+
+Role-based access
+
+🔹 3. Database
+
+SQL (MySQL, PostgreSQL, Oracle, etc.)
+
+Joins, Indexing, Views, Stored Procedures
+
+NoSQL (MongoDB, Redis) for caching or documents
+
+Database Design (Normalization, relationships, primary/foreign keys)
+
+🔹 4. Microservices Architecture
+
+REST principles
+
+Spring Cloud (Eureka, API Gateway, Config Server, Feign Client)
+
+Service Communication (REST, gRPC, Messaging)
+
+Resilience (Circuit breaker, Retry, Fallback)
+
+Event-Driven Architecture (Kafka, RabbitMQ)
+
+🔹 5. Frontend (Basic Knowledge)
+
+Angular / React (for UI integration with backend APIs)
+
+HTML, CSS, JavaScript, TypeScript basics
+
+🔹 6. DevOps & CI/CD
+
+Build Tools: Maven/Gradle
+
+Version Control: Git, GitHub/GitLab/Bitbucket
+
+CI/CD: Jenkins, GitHub Actions, GitLab CI
+
+Containerization: Docker (Dockerfile, Docker Compose)
+
+Orchestration: Kubernetes basics
+
+🔹 7. Cloud Platforms
+
+AWS / Azure / GCP (choose at least one)
+
+EC2, S3, RDS, Lambda, IAM
+
+Deployment of microservices
+
+🔹 8. Testing
+
+Unit Testing: JUnit, Mockito
+
+Integration Testing
+
+API Testing: Postman, RestAssured
+
+🔹 9. Other Essentials
+
+API Documentation: Swagger / OpenAPI
+
+Monitoring & Logging: ELK stack (Elasticsearch, Logstash, Kibana), Prometheus + Grafana
+
+Performance: Caching, Profiling, Load Testing (JMeter)
+
+Security Best Practices (SQL injection prevention, XSS, CSRF)
+
+✅ Summary:
+To build enterprise-level apps, you need Java + Spring Boot + Microservices + Database + Security + CI/CD + Cloud + Testing.
+This is the professional stack companies expect.
